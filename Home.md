@@ -1,4 +1,4 @@
-[[_TOC_]]
+__TOC__
  
 ## Intro
 This page is designed to reproduce TOC/content overlap in print preview. Scroll past the TOC to see many sections and subsections.
